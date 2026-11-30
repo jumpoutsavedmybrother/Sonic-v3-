@@ -28,7 +28,7 @@ Windows may show a "protected your PC" (SmartScreen) warning because the app isn
 click **More info**, then **Run anyway**.
 
 ### Option 2: run from source
-1. Install [Python](https://www.python.org/downloads/) **3.11 or newer** (tick *Add python.exe to PATH* in the installer).
+1. Install [Python](https://www.python.org/downloads/) **3.12 ONLY** (tick *Add python.exe to PATH* in the installer).
 2. Download this repository (green **Code** button, then **Download ZIP**) and unzip it.
 3. Double-click **`setup.bat`** once. It installs the libraries Sonic needs.
 4. Double-click **`run_sonic.bat`** to start Sonic.
