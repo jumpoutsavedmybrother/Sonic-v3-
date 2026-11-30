@@ -18,7 +18,7 @@ a slider for every app, a master volume, and now-playing controls for Spotify (o
 - **Album-art colours**: the interface takes its accent colour from the current cover.
 - **Auto-duck**: lowers the music while Discord, Teams, Zoom (and similar) are making sound, then fades it back.
 - **System tray icon** and optional **start with Windows**.
-- **Themes**: six colour themes plus a blurred **glass** theme.
+- **Themes**: six colour themes plus a **liquid glass** theme due to many requests.
 
 ## Download and run
 
