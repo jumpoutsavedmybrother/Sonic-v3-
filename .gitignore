@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Editors / OS
+.idea/
+.vscode/
+.thonny/
+.DS_Store
+Thumbs.db
+
+# Local settings (these live in %APPDATA%\Sonic, but just in case)
+config.json
+*.tmp
